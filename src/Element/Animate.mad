@@ -1,0 +1,76 @@
+type AdditionAttribute = Additive | Accumulate
+
+type TargetAttribute = Href(String) | AttributeName(String)
+
+type TimingAttribute = Begin | Dur | End | Min | Max | Restart | RepeatCount | RepeatDur | Fill
+
+type ValueAttribute = CalcMode | Values | KeyTimes | KeySplines | From | To | By
+
+type ConditionalProcessingAttribute = RequiredExtensions | SystemLanguage
+
+type CoreAttribute = Id | Tabindex | Autofocus | Lang | XmlSpace | Class | Style
+
+export type Event
+  = Begin
+  | End
+  | Repeat
+  | Cancel
+  | CanPlay
+  | CanPlayThrough
+  | Change
+  | Click
+  | Close
+  | Copy
+  | CueChange
+  | Cut
+  | DblClick
+  | Drag
+  | DragEnd
+  | DragEnter
+  | DragExit
+  | DragLeave
+  | DragOver
+  | DragStart
+  | Drop
+  | DurationChange
+  | Emptied
+  | Ended
+  | Error
+  | Focus
+  | Input
+  | Invalid
+  | KeyDown
+  | KeyPress
+  | KeyUp
+  | Load
+  | LoadedData
+  | LoadedMetadata
+  | LoadStart
+  | MouseDown
+  | MouseEnter
+  | MouseLeave
+  | MouseMove
+  | MouseOut
+  | MouseOver
+  | MouseUp
+  | Paste
+  | Pause
+  | Play
+  | Playing
+  | Progress
+  | RateChange
+  | Reset
+  | Resize
+  | Scroll
+  | Seeked
+  | Seeking
+  | Select
+  | Show
+  | Stalled
+  | Submit
+  | Suspend
+  | TimeUpdate
+  | Toggle
+  | VolumeChange
+  | Waiting
+  | Wheel

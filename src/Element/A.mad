@@ -1,0 +1,76 @@
+import type { EventHandler } from "@/Event"
+
+
+
+// https://www.w3.org/TR/SVG/linking.html#AElement
+type AriaAttribute
+  = AriaActiveDescendant
+  | AriaAtomic
+  | AriaAutocomplete
+  | AriaBusy
+  | AriaChecked
+  | AriaColcount
+  | AriaColindex
+  | AriaColspan
+  | AriaControls
+  | AriaCurrent
+  | AriaDescribedBy
+  | AriaDetails
+  | AriaDisabled
+  | AriaDropEffect
+  | AriaErrorMessage
+  | AriaExpanded
+  | AriaFlowTo
+  | AriaGrabbed
+  | AriaHaspopup
+  | AriaHidden
+  | AriaInvalid
+  | AriaKeyShortcuts
+  | AriaLabel
+  | AriaLabelledBy
+  | AriaLevel
+  | AriaLive
+  | AriaModal
+  | AriaMultiline
+  | AriaMultiselectable
+  | AriaOrientation
+  | AriaOwns
+  | AriaPlaceholder
+  | AriaPosInset
+  | AriaPressed
+  | AriaReadonly
+  | AriaRelevant
+  | AriaRequired
+  | AriaRoleDescription
+  | AriaRowCount
+  | AriaRowIndex
+  | AriaRowSpan
+  | AriaSelected
+  | AriaSetSize
+  | AriaSort
+  | AriaValueMax
+  | AriaValueMin
+  | AriaValueNow
+  | AriaValueText
+  | AriaRole
+
+type ConditionalProcessingAttribute = RequiredExtensions | SystemLanguage
+type CoreAttribute = Id | Tabindex | Lang | XmlSpace | Class | Style
+
+
+export type PresentationalAttribute
+  = Href
+  | Target
+  | Download
+  | Ping
+  | Rel
+  | HrefLang
+  | AType
+  | ReferrerPolicy
+
+export type AAttribute
+  = AriaAttribute
+  | PresentationalAttribute
+  | EventHandler
+  | ConditionalProcessingAttribute
+  | CoreAttribute
